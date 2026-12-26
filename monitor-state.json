@@ -1,6 +1,6 @@
 {
   "website": {
-    "successes": 0,
+    "successes": 1,
     "state": "unavailable",
     "delivered": "firing"
   },
@@ -15,12 +15,12 @@
     "delivered": "resolved"
   },
   "docs": {
-    "successes": 0,
+    "successes": 1,
     "state": "unavailable",
     "delivered": "firing"
   },
   "engine": {
-    "successes": 0,
+    "successes": 1,
     "state": "unavailable",
     "delivered": "firing"
   }

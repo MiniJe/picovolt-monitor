@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T08:50:37.126166Z",
+  "generated_at": "2026-12-26T08:55:49.889654Z",
   "max_age_seconds": 600,
   "monitoring_mode": "external_scheduled",
   "components": [
@@ -8,44 +8,39 @@
       "id": "website",
       "name": "Website",
       "state": "unavailable",
-      "latency_ms": 448,
+      "latency_ms": 1294,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     },
     {
       "id": "hub",
       "name": "PicoVolt Hub",
       "state": "operational",
-      "latency_ms": 696,
+      "latency_ms": 686,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     },
     {
       "id": "hub-api",
       "name": "Hub API",
       "state": "operational",
-      "latency_ms": 625,
+      "latency_ms": 641,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     },
     {
       "id": "docs",
       "name": "Documentation",
       "state": "unavailable",
-      "latency_ms": 452,
+      "latency_ms": 643,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     },
     {
       "id": "engine",
       "name": "Browser engine delivery",
       "state": "unavailable",
-      "latency_ms": 451,
+      "latency_ms": 1262,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     }
   ],
   "history": [
-    {
-      "observed_at": "2026-12-24T16:26:20.824158Z",
-      "passed": 5,
-      "total": 5
-    },
     {
       "observed_at": "2026-12-24T16:34:01.529817Z",
       "passed": 5,
@@ -1480,8 +1475,35 @@
       "observed_at": "2026-12-26T08:50:37.126166Z",
       "passed": 2,
       "total": 5
+    },
+    {
+      "observed_at": "2026-12-26T08:55:49.889654Z",
+      "passed": 2,
+      "total": 5
     }
   ],
-  "incidents": [],
+  "incidents": [
+    {
+      "id": "01MARRQ3NVDM1FSZ6E77M0FWZB",
+      "source": "incident.io",
+      "title": "Browser engine delivery availability check",
+      "state": "investigating",
+      "updated_at": "2026-12-26T08:50:43.068Z"
+    },
+    {
+      "id": "01MARRQ3DVPEWV9DA6ADW43G0K",
+      "source": "incident.io",
+      "title": "Documentation availability check",
+      "state": "investigating",
+      "updated_at": "2026-12-26T08:50:42.819Z"
+    },
+    {
+      "id": "01MARRQ3ASBMW4987G9JJTC8HF",
+      "source": "incident.io",
+      "title": "Website availability check",
+      "state": "investigating",
+      "updated_at": "2026-12-26T08:50:42.729Z"
+    }
+  ],
   "status_page_url": "https://status.picovolt.dev/"
 }
