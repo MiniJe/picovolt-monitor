@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T08:56:59.864159Z",
+  "generated_at": "2026-12-26T09:08:48.107218Z",
   "max_age_seconds": 600,
   "monitoring_mode": "external_scheduled",
   "components": [
@@ -8,44 +8,39 @@
       "id": "website",
       "name": "Website",
       "state": "operational",
-      "latency_ms": 996,
+      "latency_ms": 805,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     },
     {
       "id": "hub",
       "name": "PicoVolt Hub",
       "state": "operational",
-      "latency_ms": 510,
+      "latency_ms": 404,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     },
     {
       "id": "hub-api",
       "name": "Hub API",
       "state": "operational",
-      "latency_ms": 550,
+      "latency_ms": 418,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     },
     {
       "id": "docs",
       "name": "Documentation",
       "state": "operational",
-      "latency_ms": 453,
+      "latency_ms": 384,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     },
     {
       "id": "engine",
       "name": "Browser engine delivery",
       "state": "operational",
-      "latency_ms": 1046,
+      "latency_ms": 759,
       "detail": "External HTTPS observation; not a guarantee of full user journey availability."
     }
   ],
   "history": [
-    {
-      "observed_at": "2026-12-24T16:41:23.820500Z",
-      "passed": 5,
-      "total": 5
-    },
     {
       "observed_at": "2026-12-24T16:48:18.782015Z",
       "passed": 5,
@@ -1480,16 +1475,13 @@
       "observed_at": "2026-12-26T08:56:59.864159Z",
       "passed": 5,
       "total": 5
-    }
-  ],
-  "incidents": [
+    },
     {
-      "id": "01MARRQ3NVDM1FSZ6E77M0FWZB",
-      "source": "incident.io",
-      "title": "Browser engine delivery availability check",
-      "state": "investigating",
-      "updated_at": "2026-12-26T08:50:43.068Z"
+      "observed_at": "2026-12-26T09:08:48.107218Z",
+      "passed": 5,
+      "total": 5
     }
   ],
+  "incidents": [],
   "status_page_url": "https://status.picovolt.dev/"
 }
